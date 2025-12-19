@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Berita - AriftAuto</title>
+    <link rel="stylesheet" href="css/motorsport_isi.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <marquee behavior="scroll" direction="left">🔥 Breaking News: Mobil listrik terbaru meluncur di Indonesia! 🔥
+    </marquee>
+
+    <section class="slider-container">
+
+        <div class="slider" id="slider">
+            <img src="images/motor 6.1.avif" alt="">
+            <img src="images/motor 6.2.webp" alt="">
+            <img src="images/motor 6.3.webp" alt="">
+            <img src="images/motor 6.4.webp" alt="">
+        </div>
+
+        <button class="nav prev" onclick="moveSlide(-1)">⮜</button>
+        <button class="nav next" onclick="moveSlide(1)">⮞</button>
+    </section>
+
+    <main class="content">
+        <h2>Persaingan Sengit Para Pembalap Terjadi di Subaru BRZ Super Series 2025</h2>
+
+        <p>
+            Max Motorsport berhasil menyelenggarakan putaran ketiga dan  keempat Subaru BRZ Super Series 2025 di Pertamina Mandalika International Circuit pada 19– 20 Juli 2025.
+            Balapan one-make race ini menjadi bagian dari rangkaian Mandalika Festival of  Speed 2025, dan kembali menghadirkan adu performa sengit dari para pembalap terbaik  nasional.
+            Pada Race 3 yang berlangsung Sabtu, 19 Juli 2025 kemarin, pembalap Rio S.B. (Rizqy Motorsport) tampil  dominan sebagai juara pertama. Ia bertahan di posisi pertama sejak balapan dimulai.
+            Diikuti di  belakangnya oleh pembalap senior Fitra Eri (Bumidia Racing) dan Demas Agil (Dewa United  Motorsport x MSRT) di posisi ketiga.
+            Kemudian pada Race 4 (20/7) giliran Demas Agil mencuri perhatian dengan kemenangan  cukup memukau. Ia menuntaskan lomba dalam waktu 28:13.222, sekaligus mencatatkan fastest  lap 1:51.512.   Sementara itu, Rio S.B. sukses finish di posisi kedua, terpaut 5,7 detik, sementara Fitra Eri mengisi podium  ketiga.
+        </p>
+
+        <p>
+            Selanjutnya, untuk kategori tambahan seperti AM Class diraih oleh Batara Midchar (Cusco Indonesia) memenangkan kedua race secara konsisten. Selanjutnya untuk kategori PRO-AM Class, Henri (Wish Motorsport) keluar sebagai pemenang di race keempat.
+            Kemudian untuk kategori Rookie Class, dimenangkan oleh Agung Setyadhi (Bumidia Racing).
+            “Kami melihat BRZ Super Series sebagai platform yang sangat ideal untuk membawa semangat  dan performa khas Subaru ke lintasan sirkuit. Ini adalah bentuk dukungan kami terhadap dunia  motorsport Indonesia sekaligus membawa DNA balap Subaru lebih dekat ke para pecinta  otomotif,” ujar Arie Christopher, CEO Subaru Indonesia (21/7).
+        </p>
+
+        <p>
+            Arie juga menambahkan bahwasanya Subaru Indonesia terus menunjukkan komitmennya dalam  memajukan motorsport Tanah Air.
+            “Melalui dukungan pada ajang ini, Subaru Indonesia  memperkuat posisinya sebagai brand global yang tidak hanya unggul dalam teknologi kendaraan, namun juga aktif dalam mendukung pertumbuhan ekosistem balap yang sehat dan  berkelanjutan,” tambah Arie.
+        </p>
+        </main>
+
+    <div class="back-container">
+        <a href="/motorsport.html" class="btn-back">← Kembali ke Motorsport</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        let index = 0;
+
+        function moveSlide(step) {
+            const slider = document.getElementById("slider");
+            const slides = slider.children;
+            const total = slides.length;
+
+            index += step;
+
+            if (index >= total) index = 0;
+            if (index < 0) index = total - 1;
+
+            slider.style.transform = `translateX(-${index * 100}%)`;
+        }
+    </script>
+
+</body>
+
+</html>

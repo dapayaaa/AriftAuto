@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Berita - AriftAuto</title>
+    <link rel="stylesheet" href="css/motorsport_isi.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <marquee behavior="scroll" direction="left">🔥 Breaking News: Mobil listrik terbaru meluncur di Indonesia! 🔥
+    </marquee>
+
+    <section class="slider-container">
+
+        <div class="slider" id="slider">
+            <img src="images/motor 4.1.avif" alt="">
+            <img src="images/motor 4.2.avif" alt="">
+            <img src="images/motor 4.3.avif" alt="">
+            <img src="images/motor 4.4.avif" alt="">
+        </div>
+
+        <button class="nav prev" onclick="moveSlide(-1)">⮜</button>
+        <button class="nav next" onclick="moveSlide(1)">⮞</button>
+    </section>
+
+    <main class="content">
+        <h2>Mendekati Rally Dakar 2026, Jeje Latihan Langsung di Gurun Sahara</h2>
+
+        <p>
+            Julian Johan, pereli Indonesia yang akan tampil di ajang Rally Dakar 2026, belum lama ini menyelesaikan sesi latihan resmi, yang diadakan di Gurun Sahara, Maroko, Afrika Utara. Latihan tersebut diadakan pada awal September 2025 silam, bersama tim Compagnie Saharienne.
+            Ada sejumlah hal yang dipelajari secara langsung oleh pria yang akrab disapa Jeje ini. Mulai dari adaptasi terhadap unit Toyota Land Cruiser Seri 100 dengan format Left Hand Drive (LHD), pengenalan rute, hingga simulasi kompetisi yang nantinya diselenggarakan di atas gurun pasir Arab Saudi.
+        </p>
+
+        <p>
+            Selama lima hari melakukan latihan bersama tim Perancis tersebut, Jeje, menjelaskan dalam sesi latihan dirinya tidak hanya mendapat pembekalan secara praktek. Namun ia juga mendapatkan pengetahuan secara teori yang disampaikan oleh mentor. Hal ini dimaksudkan agar dirinya mendapat gambaran untuk kompetisi secara utuh, serta beberapa hal penting terkait kompetisi Rally Dakar 2026.
+            “Jadi mobil yang saya pakai pada saat latihan kemarin itu sebenarnya bukan yang nanti akan saya pakai. Memang sama-sama Land Cruiser yang Seri 100, serta spesifikasi juga sama persis. Tapi karena mobil yang saya sewa itu belum siap, jadi pakai mobil yang satunya lagi. Dan memang sudah siap untuk dipakai latihan,” jelas Jeje.
+        </p>
+
+        <p>
+            Jeje juga turut mengungkapkan kehadirannya untuk ajang Rally Dakar 2026, turut membuat tim ini terkejut. Benar-benar tidak menyangka bahwa ada peserta dari Indonesia, yang akhirnya memutuskan untuk ikut dalam Rally Dakar. “Pertama mereka tuh antusias karena ini ada orang Indonesia dari negara yang tidak disangka akan ikut. Karena mungkin Indonesia itu bukan satu negara yang yang diprediksi akan ikut,” pungkasnya.
+        </p>
+        </main>
+
+    <div class="back-container">
+        <a href="/motorsport.html" class="btn-back">← Kembali ke Motorsport</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        let index = 0;
+
+        function moveSlide(step) {
+            const slider = document.getElementById("slider");
+            const slides = slider.children;
+            const total = slides.length;
+
+            index += step;
+
+            if (index >= total) index = 0;
+            if (index < 0) index = total - 1;
+
+            slider.style.transform = `translateX(-${index * 100}%)`;
+        }
+    </script>
+
+</body>
+
+</html>

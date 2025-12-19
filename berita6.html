@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Berita - AriftAuto</title>
+    <link rel="stylesheet" href="css/berita.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <marquee behavior="scroll" direction="left">🔥 Breaking News: Mobil listrik terbaru meluncur di Indonesia! 🔥</marquee>
+
+<!-- Slide Gambar -->
+<section class="slider-container">
+
+    <div class="slider" id="slider">
+        <img src="images/berita 6.1.jpg" alt="">
+        <img src="images/berita 6.2.avif" alt="">
+    </div>
+
+    <button class="nav prev" onclick="moveSlide(-1)">⮜</button>
+    <button class="nav next" onclick="moveSlide(1)">⮞</button>
+</section>
+
+<main class="content">
+    <h2>First Impression Jetour T2, Harganya Ngagetin!</h2>
+
+    <p>
+       First impression Jetour T2 cukup mengagetkan, bagaimana tidak, mobil dengan tampilan dan fitur yang cukup modern tapi harganya tidak tergolong mahal di kelasnya, yaitu Rp 588 juta (OTR Jakarta).
+    Jetour T2 mengusung konsep Rugged Adventure SUV. Punya tampilan adventure, T2 memiliki dimensi panjang 4.785 mm, lebar 2.006 mm, tinggi 1.880 mm, dan jarak sumbu roda 2.800 mm. Hasilnya mobil ini memberikan kabin cukup luas dan pengalaman berkendara yang lega.
+    Desain eksterior yang ikonik dengan siluet boxy, grille khas, velg unik, garis bodi tegas, dan pencahayaan futuristik memadukan ketangguhan offroad dengan keanggunan urban.
+    Jetour T2 mengadopsi struktur Hardtop Cage Body dengan 80% high-strength steel, torsional stiffness 31.000 Nm, atap yang mampu menahan beban hingga 300 kg, serta penguatan kaki-kaki dan metal underbody shield.
+    Mobil SUV asal Tiongkok ini menggunakan mesin Kunpeng Power 2.0 TGDI yang diklaim punya tenaga 245 PS dan torsi 375 Nm. Untuk menghadirkan sensasi berkendara yang fun, T2 dilengkapi sistem X-WD Intelligent 4WD dengan enam mode berkendara dan fitur All-Terrain Offroad Assist Mode, Intelligent Crawling, dan Hill Descent Control.
+    </p>
+
+    <p>
+       Bicara kelengkapan fitur, T2 sudah dilengkapi 540° Panoramic Camera, fitur Bosch 5 + 3 ADAS sensor suite generasi terbaru, kombinasi radar generasi kelima dan kamera generasi ketiga ini ini memberikan jangkauan deteksi yang lebih jauh, kemampuan pengenalan objek yang lebih luas, serta kecerdasan sensor-fusion yang lebih akurat.
+        Kemudian fitur Forward Collision Warning dan Rear Collision Warning bekerja bersama Advanced Emergency Braking untuk mencegah potensi tabrakan dari depan maupun belakang, sementara Blind Spot Detection dan Lane Change Warning menjaga keamanan saat berpindah jalur.
+    </p>
+
+    <p>
+       Untuk membantu pengemudi tetap nyaman dalam perjalanan, ada fitur Adaptive Cruise Control, Intelligent Cruise Assist, Lane Keeping Assist, dan Traffic Jam Assist untuk menjaga kecepatan, jarak, dan posisi kendaraan secara otomatis, membuat perjalanan jauh maupun kondisi macet lebih santai.
+    Saat manuver atau parkir, 540° Surround Vision, Door Open Warning, dan Rear Crossing Traffic Alert memberikan pandangan menyeluruh dan peringatan dini agar lebih aman. Kemudian Intelligent High Beam meningkatkan visibilitas malam tanpa mengganggu kendaraan lain, dan Wading Radar memantau kedalaman air saat melewati genangan.
+    </p>
+</main>
+
+<div class="back-container">
+    <a href="/berita_terbaru.html" class="btn-back">← Kembali ke Berita Terbaru</a>
+</div>
+
+<footer>
+    <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+</footer>
+
+<script>
+let index = 0;
+
+function moveSlide(step) {
+    const slider = document.getElementById("slider");
+    const slides = slider.children;
+    const total = slides.length;
+
+    index += step;
+
+    if (index >= total) index = 0;
+    if (index < 0) index = total - 1;
+
+    slider.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+
+</body>
+</html>

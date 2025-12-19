@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Berita - AriftAuto</title>
+    <link rel="stylesheet" href="css/berita.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <marquee behavior="scroll" direction="left">🔥 Breaking News: Mobil listrik terbaru meluncur di Indonesia! 🔥</marquee>
+
+<!-- Slide Gambar -->
+<section class="slider-container">
+
+    <div class="slider" id="slider">
+        <img src="images/berita 5.1.avif" alt="">
+        <img src="images/berita 5.2.png" alt="">
+    </div>
+
+    <button class="nav prev" onclick="moveSlide(-1)">⮜</button>
+    <button class="nav next" onclick="moveSlide(1)">⮞</button>
+</section>
+
+<main class="content">
+    <h2>Tiga Dealer DFSK Baru Resmi Beroperasi, Salah Satunya Ada di Manokwari!</h2>
+
+    <p>
+       Tiga dealer DFSK baru resmi beroperasi menjelang akhir tahun 2025. Menariknya, salah satu dari dealer itu lokasinya ada di Manokwari, Papua Barat. Dua dealer terbarunya ada di Batam dan Depok.
+        Penambahan tiga dealer resmi ini memastikan pelanggan di Indonesia bagian timur, kota kepulauan strategis, dan pusat urban dapat menikmati rangkaian lengkap kendaraan DFSK, mulai dari kendaraan penumpang, kendaraan komersial, hingga solusi kendaraan listrik.
+        “Pembukaan tiga dealer resmi ini merupakan langkah penting dalam misi DFSK untuk semakin dekat dengan pelanggan di seluruh Indonesia. Setiap outlet dilengkapi fasilitas modern, teknisi terlatih, dan layanan 3S (Sales, Service, Spare Parts) untuk memberikan pengalaman kepemilikan yang optimal” ujar Franz Wang, Chief Operating Officer PT Sokonindo Automobile.
+        
+    </p>
+
+    <p>
+       Berikut alamat tiga dealer baru DFSK:
+    DFSK Manokwari – Papua Barat
+    Memperkuat jangkauan DFSK di Indonesia timur dan menjawab kebutuhan kendaraan komersial serta mobilitas modern di kawasan tersebut. Dealer resmi ini berlokasi di Anday, Manokwari Selatan, Papua Barat 98313.
+    DFSK Batam – Kepulauan Riau
+    Berlokasi di kawasan industri dan logistik strategis untuk melayani pelanggan ritel maupun fleet. Dealer resmi ini berlokasi di One Batam Mall, Kota Batam, Kepulauan Riau 29444.
+    DFSK Depok – Jawa Barat
+    Memperluas cakupan DFSK di wilayah Jabodetabek untuk menjawab tingginya minat konsumen urban. Dealer resmi ini berlokasi di Jl. Margonda No. 250, Kec. Beji, Kota Depok, Jawa Barat 16423.
+    </p>
+
+    <p>
+       Tiga dealer DFSK baru resmi beroperasi untuk melayani permintaan dari masing-masing wilayahnya. Adapun dealer DFSK Depok dan DFSK Manokwari dilengkapi layanan 3S (Sales, Service, Spare Parts) dengan standar global DFSK, mencakup:
+• Ruang servis modern dengan peralatan diagnostik mutakhir.
+• Teknisi bersertifikat yang telah mendapatkan pelatihan resmi DFSK.
+• Ketersediaan suku cadang asli yang terjamin keaslian dan kualitasnya.
+• Layanan Fast-Track untuk pekerjaan ringan dan perawatan berkala.
+• Garansi resmi DFSK, termasuk dukungan untuk kendaraan listrik seperti Seres E1.
+• Customer lounge yang nyaman untuk meningkatkan pengalaman pelanggan.
+Sementara itu, DFSK Batam yang berstatus 1S menerapkan konsep Boutique Store (Mall) yang dipadukan dengan Authorized Workshop Service (AWS), sehingga tetap dapat memberikan layanan penjualan dan purna jual yang optimal bagi konsumen.
+    </p>
+</main>
+
+<div class="back-container">
+    <a href="/berita_terbaru.html" class="btn-back">← Kembali ke Berita Terbaru</a>
+</div>
+
+<footer>
+    <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+</footer>
+
+<script>
+let index = 0;
+
+function moveSlide(step) {
+    const slider = document.getElementById("slider");
+    const slides = slider.children;
+    const total = slides.length;
+
+    index += step;
+
+    if (index >= total) index = 0;
+    if (index < 0) index = total - 1;
+
+    slider.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+
+</body>
+</html>

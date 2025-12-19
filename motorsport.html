@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorsport - AriftAuto</title>
+    <link rel="stylesheet" href="css/motorsport.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="berita_terbaru.html">Berita Terbaru</a> 
+        <a href="video_review.html">Video Review</a>     
+        <a href="data_penjualan.html">Data Penjualan</a>
+        <a href="motorsport.html" class="active">Motorsport</a>    
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <marquee behavior="scroll" direction="left">
+        🔥 Breaking News: Lando Norris berhasil meraih Juara Dunia pertamanya di F1 Abu-Dhabi 2025 ! 🔥
+    </marquee>
+
+    <!-- Katerogori -->
+    <section class="kategori">
+        <button onclick="filterBerita('all')">Semua</button>
+        <button onclick="filterBerita('drifting')">Drifting</button>
+        <button onclick="filterBerita('f1')">Formula 1</button>
+        <button onclick="filterBerita('rally')">Rally</button>
+        <button onclick="filterBerita('touring')">Touring</button>
+    </section>
+
+    <section class="konten">
+        <h2>Berita Motorsport</h2>
+
+        <div class="berita-grid">
+
+            <!-- Drifting -->
+            <div class="berita-card drifting">
+                <img src="images/motor 1.1.avif" alt="">
+                <h3>Drama di Drifting: Last Lap Menentukan Juara</h3>
+                <p>Ahmad Rofbell Ardante Dominasi Seri Kejurnas Drift 2025...</p>
+                <a href="motorsport1.html" class="btn-info">Baca Selengkapnya</a>
+            </div>
+
+            <!-- F1 -->
+            <div class="berita-card f1">
+                <img src="images/motor 2.1.jpeg" alt="">
+                <h3>Lando Norris mengakhiri Formula 1 musim 2025 sebagai juara dunia</h3>
+                <p>Kepastian Norris menjadi kampiun diperoleh usai ia finis ketiga dalam...</p>
+                <a href="motorsport2.html" class="btn-info">Baca Selengkapnya</a>
+            </div>
+
+            <div class="berita-card f1">
+                <img src="images/motor 3.1.webp" alt="">
+                <h3>Hamilton: Saat Libur, Tidak Ada yang Bisa Hubungi Saya</h3>
+                <p>Lewis Hamilton sudah tidak sabar menanti jeda musim dingin...</p>
+                <a href="motorsport3.html" class="btn-info">Baca Selengkapnya</a>
+            </div>
+
+            <!-- Rally -->
+            <div class="berita-card rally">
+                <img src="images/motor 4.4.avif" alt="">
+                <h3>Mendekati Rally Dakar 2026, Jeje Latihan Langsung di Gurun Sahara</h3>
+                <p>Julian Johan, pereli Indonesia yang akan tampil di ajang Rally Dakar 2026...</p>
+                <a href="motorsport4.html" class="btn-info">Baca Selengkapnya</a>
+            </div>
+
+            <div class="berita-card rally">
+                <img src="images/motor 5.4.avif" alt="">
+                <h3>Dewa United Motorsports Kunci Gelar Juara Nasional Sprint Rally 2025</h3>
+                <p>Dewa United Motorsports kembali mendominasi dengan meraih gelar...</p>
+                <a href="motorsport5.html" class="btn-info">Baca Selengkapnya</a>
+            </div>
+
+            <!-- Touring -->
+            <div class="berita-card touring">
+                <img src="images/motor 6.1.avif" alt="">
+                <h3>Persaingan Sengit Para Pembalap Terjadi di Subaru BRZ Super Series 2025</h3>
+                <p>Max Motorsport berhasil menyelenggarakan putaran ketiga dan...</p>
+                <a href="motorsport6.html" class="btn-info">Baca Selengkapnya</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+    </footer>
+
+    <!-- Filter -->
+    <script>
+        function filterBerita(kategori) {
+            let cards = document.querySelectorAll(".berita-card");
+
+            cards.forEach(card => {
+                if (kategori === "all") {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = card.classList.contains(kategori) ? "block" : "none";
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

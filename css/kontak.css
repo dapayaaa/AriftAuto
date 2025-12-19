@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #e3eeff, #f5f8ff);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    background-color: #0d6efd;
+    color: white;
+    padding: 20px 0;
+}
+
+header .logo {
+    width: 185px;
+    display: block;
+    margin: 0 auto;
+}
+
+.menu {
+    text-align: center;
+    background-color: #222;
+    padding: 10px 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #ffcc00;
+}
+
+marquee {
+    background: #ff0101;
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.kontak-wrapper {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 25px;
+}
+
+.kontak-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    animation: fadeIn 0.7s ease;
+}
+
+.kontak-card h2 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.kontak-card .subjudul {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.kontak-card input,
+.kontak-card textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.kontak-card input:focus,
+.kontak-card textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13,110,253,0.3);
+}
+
+.kontak-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #0d6efd;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kontak-card button:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    animation: slideIn 0.8s ease;
+}
+
+.info-card h3 {
+    color: #0d6efd;
+}
+
+.info-box {
+    margin-bottom: 15px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 220px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* Animasi */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* Responsif */
+@media(max-width: 850px) {
+    .kontak-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Berita - AriftAuto</title>
+    <link rel="stylesheet" href="css/berita.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <marquee behavior="scroll" direction="left">🔥 Breaking News: Mobil listrik terbaru meluncur di Indonesia! 🔥</marquee>
+
+<!-- Slide Gambar -->
+<section class="slider-container">
+
+    <div class="slider" id="slider">
+        <img src="images/berita 4.1.avif" alt="">
+        <img src="images/berita 4.2.avif" alt="">
+    </div>
+
+    <button class="nav prev" onclick="moveSlide(-1)">⮜</button>
+    <button class="nav next" onclick="moveSlide(1)">⮞</button>
+</section>
+
+<main class="content">
+    <h2>Fun Fact Mobil Listrik, Apa Benar Lebih Hemat Dari Mobil Bensin?</h2>
+
+    <p>
+       Popularitas mobil listrik semakin pesat, punya desain yang futuristik, fitur yang modern serta harga yang bisa bersaing dengan mobil berbahan bakar BBM menjadikan masyarakat tertarik untuk memilikinya. Selain itu, menggunakan mobil listrik juga katanya bisa lebih hemat dibandingkan pakai mobil ICE (Internal Combusion Engine).
+        Dilansir Precedence Research, pertumbuhan kendaraan listrik, termasuk mobil listrik, diprediksi akan terus meningkat sebesar 23,1% setiap tahunnya selama 2022-2030. Berikut fun fact mobil listrik yang dilansir dari beberapa sumber:
+        
+    </p>
+
+    <p>
+       Fun fact mobil listrik selanjutnya adalah mobil listrik itu tidak sepenuhnya ramah lingkungan. Dilansir Young People Trust for the Environment, emisi karbon yang dihasilkan dalam pembuatan mobil listrik bisa 2 kali lebih banyak daripada mobil berbahan bakar minyak.
+        Besarnya emisi karbon pada pembuatan mobil listrik berasal dari produksi baterainya. Pembuatan baterai berkapasitas 1 kWh diperkirakan menghasilkan emisi sebesar 150 kg karbon dioksida. Jika diambil rata-rata mobil listrik menggunakan baterai berkapasitas 60 kWh, maka dihasilkan 9 ton karbon dioksida hanya untuk membuat baterainya.
+    </p>
+
+    <p>
+       Mobil listrik lebih ramah di kantong? Secara umum, mobil listrik jauh lebih ramah di kantong dibanding mobil berbahan bakar minyak bumi dalam penggunaanya. Dilansir Kata Data, mobil listrik hanya memerlukan biaya Rp 10 ribu untuk menempuh jarak 72 kilometer. Sementara, mobil berbahan bakar minyak perlu membayar Rp 60.000 sampai Rp 70.000 untuk menempuh jarak yang sama.
+    </p>
+</main>
+
+<div class="back-container">
+    <a href="/berita_terbaru.html" class="btn-back">← Kembali ke Berita Terbaru</a>
+</div>
+
+<footer>
+    <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+</footer>
+
+<script>
+let index = 0;
+
+function moveSlide(step) {
+    const slider = document.getElementById("slider");
+    const slides = slider.children;
+    const total = slides.length;
+
+    index += step;
+
+    if (index >= total) index = 0;
+    if (index < 0) index = total - 1;
+
+    slider.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+
+</body>
+</html>

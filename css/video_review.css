@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f3f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    background-color: #0d6efd;
+    color: white;
+    padding: 20px 0;
+}
+
+header .logo {
+    width: 185px;
+    display: block;
+    margin: 0 auto;
+}
+
+.menu {
+    text-align: center;
+    background-color: #222;
+    padding: 10px 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #ffcc00;
+}
+
+marquee {
+    background-color: #ff0101;
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.konten {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.konten h2 {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+/* Grid video 2 klom */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.video-box {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.video-box iframe {
+    width: 100%;
+    height: 290px;
+    border: none;
+    border-radius: 10px;
+}
+
+.judul-video {
+    font-weight: bold;
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}

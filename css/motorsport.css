@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f3f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    background-color: #0d6efd;
+    color: white;
+    padding: 20px 0;
+}
+
+header .logo {
+    width: 185px;
+    display: block;
+    margin: 0 auto;
+}
+
+.menu {
+    text-align: center;
+    background-color: #222;
+    padding: 10px 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: #ffcc00;
+}
+
+marquee {
+    background-color: #ff0101;
+    color: #fff;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Button Kategori */
+.kategori {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.kategori button {
+    background-color: #0d6efd;
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.kategori button:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+/* Wrapper */
+.konten {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.konten h2 {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 25px;
+}
+
+.berita-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.berita-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.berita-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.berita-card h3 {
+    padding: 10px;
+    font-size: 18px;
+    color: #222;
+}
+
+.berita-card p {
+    padding: 0 10px 15px 10px;
+    color: #555;
+}
+
+/* Selengkapnya */
+.btn-info {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background-color: #0d6efd;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 0 0 10px 10px;
+}
+
+.btn-info:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}

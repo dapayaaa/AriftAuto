@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Berita - AriftAuto</title>
+    <link rel="stylesheet" href="css/berita.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/AriftAuto_logo_white_text.png" alt="Logo AriftAuto" class="logo">
+        <p>Update terbaru seputar dunia otomotif</p>
+    </header>
+
+    <marquee behavior="scroll" direction="left">🔥 Breaking News: Mobil listrik terbaru meluncur di Indonesia! 🔥</marquee>
+
+<!-- Slide Gambar -->
+<section class="slider-container">
+
+    <div class="slider" id="slider">
+        <img src="images/berita 2.1.avif" alt="">
+        <img src="images/berita 2.2.avif" alt="">
+        <img src="images/berita 2.3.avif" alt="">
+        <img src="images/berita 2.4.avif" alt="">
+    </div>
+
+    <button class="nav prev" onclick="moveSlide(-1)">⮜</button>
+    <button class="nav next" onclick="moveSlide(1)">⮞</button>
+</section>
+
+<main class="content">
+    <h2>Toyota Segarkan Kijang Innova Reborn Diesel Jelang Akhir 2025</h2>
+
+    <p>
+        Menjelang tutup tahun 2025, PT Toyota-Astra Motor (TAM) kembali memberikan penyegaran pada Kijang Innova Reborn diesel, salah satu model paling legendaris yang hingga kini masih memiliki basis konsumen terbesar di segmen MPV medium.
+        Meskipun Toyota telah sukses memasarkan Innova Zenix Hybrid, permintaan terhadap Innova Reborn justru tetap stabil. Banyak konsumen loyal yang masih mengutamakan mesin diesel karena dikenal tangguh, irit, serta mudah perawatannya. Tak heran jika model ini mendapat julukan “Innova Immortal” di kalangan penggemarnya.
+    </p>
+
+    <p>
+        Penyegaran yang dilakukan Toyota memang tidak berskala besar, namun cukup untuk membuat tampilan Innova Reborn lebih modern. Dari informasi di situs resmi Toyota-Astra Motor, terdapat enam poin utama ubahan eksterior dan interior yang membuat MPV ini tampil lebih segar. Di bagian depan, Toyota menghadirkan grille trapesium baru dengan tiga palang abu-abu berpadu bezel hitam yang lebih ramping. Desain lampu depan dipertajam dengan sudut yang lebih tegas, memberikan kesan modern dan agresif.
+        Bagian belakang juga turut mendapat sentuhan baru melalui penataan ulang emblem serta penyematan garnish hitam ramping pada pintu bagasi. Ubahan ini memberikan kesan visual yang lebih bersih dan premium. Konsumen tetap bisa memilih warna-warna favorit seperti Super White 2, Attitude Black Mica, Silver Metallic, dan Gray Metallic.
+    </p>
+
+    <p>
+        Meskipun tampilannya diperbarui, Toyota tetap mempertahankan mesin diesel 2.393 cc 2GD-FTV yang terkenal bandel. Mesin ini menghasilkan tenaga 149 PS pada 3.400 rpm dan torsi puncak 342,2 Nm pada 1.200–2.800 rpm, lengkap dengan teknologi VNT Intercooler. Pilihan transmisi otomatis dan manual tetap tersedia untuk memenuhi kebutuhan konsumen yang berbeda.
+        Penyegaran Innova Reborn ini menjadi hadiah akhir tahun bagi konsumen yang masih memprioritaskan MPV diesel tangguh. Untuk harga terbaru (OTR Jakarta), Innova Reborn 2.4 G M/T Diesel dibanderol Rp 416,6 juta, sedangkan versi 2.4 G A/T Diesel dijual Rp 437,5 juta.
+        Dengan penampilan lebih segar namun tetap mempertahankan karakter mekanis yang kuat, Toyota memastikan Innova Reborn tetap relevan di tengah persaingan MPV modern pada 2025.
+    </p>
+</main>
+
+<div class="back-container">
+    <a href="/berita_terbaru.html" class="btn-back">← Kembali ke Berita Terbaru</a>
+</div>
+
+<footer>
+    <p>&copy; 2025 AriftAuto, by Motomobi News | All Rights Reserved</p>
+</footer>
+
+<script>
+let index = 0;
+
+function moveSlide(step) {
+    const slider = document.getElementById("slider");
+    const slides = slider.children;
+    const total = slides.length;
+
+    index += step;
+
+    if (index >= total) index = 0;
+    if (index < 0) index = total - 1;
+
+    slider.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+
+</body>
+</html>
